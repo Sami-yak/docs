@@ -6,7 +6,7 @@ redirect_from:
   - /articles/unsubscribing-from-conversations
   - /articles/subscribing-to-and-unsubscribing-from-notifications
   - /articles/listing-the-issues-and-pull-requests-youre-subscribed-to
-  - /articles/watching-repositories
+  - /articles/watching- 
   - /articles/unwatching-repositories
   - /articles/watching-and-unwatching-repositories
   - /articles/watching-and-unwatching-releases-for-a-repository
